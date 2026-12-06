@@ -3,7 +3,7 @@
 > **Submission links**
 > - App listing: https://developers.reddit.com/apps/tidemark-game
 > - Demo community: https://www.reddit.com/r/tidemark_game_dev/
-> - Demo post: *(paste the public TIDEMARK #26 post permalink here)*
+> - Demo post: https://www.reddit.com/r/tidemark_game_dev/s/K3hP7oEZHY
 > - Video: *(upload `qa/video/page@d95503c092bc417cc5169e2cb2145ab9.webm` to YouTube/Vimeo/Facebook Video/Youku as public, then paste the link here)*
 
 **Tagline:** A cozy daily sandcastle game where the whole internet gets the same

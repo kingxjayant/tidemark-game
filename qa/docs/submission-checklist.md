@@ -5,7 +5,7 @@ Use these exact links and the text in `qa/docs/devpost-submission.md`.
 ## Required fields
 
 - **App listing:** https://developers.reddit.com/apps/tidemark-game
-- **Demo post:** paste the permalink to the public TIDEMARK post in `r/tidemark_game_dev` — the one titled `🏰 TIDEMARK #26 — today's tide is rolling in from the right. How long will your castle stand?`
+- **Demo post:** https://www.reddit.com/r/tidemark_game_dev/s/K3hP7oEZHY
 - **Demo community:** https://www.reddit.com/r/tidemark_game_dev/
   - Must be public and under 200 members (or Reddit admins must be able to join automatically via the preinstalled Devvit Admin Helper App).
 - **README.md:** included in repo root (`README.md`) and describes the game and how to play.
